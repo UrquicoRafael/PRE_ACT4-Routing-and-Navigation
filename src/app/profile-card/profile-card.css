@@ -1,0 +1,44 @@
+ :host { display: block; }
+.profile-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e3d4bf;
+  border-radius: 15px;
+  padding: 20px 24px;
+  margin: 0 0 22px;
+  background: linear-gradient(105deg, #fbf5ec 0%, #f6ecdf 72%, #ead9c1 100%);
+  box-shadow: 0 3px 8px rgba(54, 44, 31, 0.10);
+}
+.profile-card::after {
+  content: "";
+  position: absolute;
+  right: -45px;
+  bottom: -95px;
+  width: 300px;
+  height: 210px;
+  border-radius: 48% 0 0 0;
+  border: 26px solid rgba(205, 181, 150, 0.22);
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+.profile-card h2 {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin: -20px 0 10px -12px;
+  padding: 9px 22px;
+  border-radius: 0 0 12px 12px;
+  background: #29251f;
+  color: #fff;
+  font-size: 1.25rem;
+}
+.profile-card p { position: relative; z-index: 1; margin: 4px 0 10px; }
+.tag {
+  display: inline-block;
+  padding: 5px 13px;
+  border-radius: 20px;
+  background: #e8d6bd;
+  color: #393229;
+  font-size: 0.9rem;
+  font-weight: 700;
+}

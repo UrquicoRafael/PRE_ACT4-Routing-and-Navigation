@@ -1,0 +1,60 @@
+ :host { display: block; }
+.intro {
+  text-align: center;
+  border-bottom: 1px solid #d8c7ad;
+  padding: 12px 0 22px;
+  margin-bottom: 24px;
+  position: relative;
+}
+.intro::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  left: 50%;
+  bottom: -7px;
+  transform: translateX(-50%) rotate(45deg);
+  background: #cbb596;
+}
+.intro h1 {
+  margin: 0 0 5px;
+  color: #29251f;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+}
+.intro p {
+  color: #514a40;
+  overflow-wrap: anywhere;
+  margin: 10px 0 0;
+}
+.intro a { color: #514638; text-decoration-thickness: 1px; }
+.intro a:hover { color: #29251f; }
+/* Personal profile panel */
+.intro + section {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 0 0 22px;
+  padding: 16px 24px;
+  border: 1px solid #e3d4bf;
+  border-radius: 15px;
+  background: linear-gradient(110deg, #f8f0e5, #f3e8d8);
+  box-shadow: 0 3px 7px rgba(54, 44, 31, 0.10);
+}
+
+.intro + section .section-title {
+  border: 0;
+  border-left: 2px solid #29251f;
+  padding: 0 0 0 20px;
+  margin: 0 0 2px;
+  text-transform: none;
+  font-size: 1.35rem;
+}
+.intro + section p { margin: 0; }
+@media (max-width: 600px) {
+  .intro h1 { font-size: 1.9rem; }
+  .intro + section { align-items: flex-start; gap: 12px; padding: 14px; }
+  .intro + section::before { flex-basis: 42px; height: 42px; font-size: 1.5rem; }
+  .intro + section .section-title { padding-left: 12px; }
+}
